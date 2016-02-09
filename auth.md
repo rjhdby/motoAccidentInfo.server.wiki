@@ -9,6 +9,7 @@
 * **id** - ID пользователя
 * **r** - роль
 
+### Роли
 * READ_ONLY_ROLE = 'r'
 * STANDARD_ROLE  = 's'
 * MODERATOR_ROLE = 'm'
